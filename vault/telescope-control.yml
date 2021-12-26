@@ -1,0 +1,7 @@
+version: 1
+imports: []
+schemas:
+  - id: Telescope-Control
+    children: []
+    title: Telescope-Control
+    parent: telescope-control
