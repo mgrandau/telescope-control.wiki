@@ -6,8 +6,6 @@ updated: 1640562441505
 created: 1640538424351
 ---
 
-# Telescope-Control
-
 This project creates a service that will control the telescope remotely.
 
 For VSCODE:
