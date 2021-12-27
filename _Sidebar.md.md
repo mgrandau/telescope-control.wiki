@@ -1,3 +1,3 @@
 ## Table of Contents
 
-- [[vault/telescope-control]]
+- [[vault.telescope-control]]
