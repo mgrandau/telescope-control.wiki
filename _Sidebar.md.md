@@ -1,3 +1,3 @@
 ## Table of Contents
 
-- [[Telescope_Control]]
+- [[telescope_control]]
