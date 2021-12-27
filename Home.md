@@ -1,3 +1,4 @@
+<!--
 ---
 id: 5VR0zwmW01KjZYdl5OYZd
 title: Telescope-Control
@@ -5,6 +6,9 @@ desc: Project description
 updated: 1640562441505
 created: 1640538424351
 ---
+-->
+
+# Telescope-Control
 
 This project creates a service that will control the telescope remotely.
 
